@@ -1,0 +1,15 @@
+<table [border]="1">
+  <thead>
+  <td>User Id</td>
+  <td>User Name</td>
+  <td>User Email</td>
+    @for (user of users(); track user.id) {
+      <tr>
+        <td><input [(ngModel)]="user.id"  [disabled]="isDisable"/></td>
+        <td><input [(ngModel)]="user.name" /></td>
+        <td><input [(ngModel)]="user.email" /></td>
+      </tr>
+    }
+  </thead>
+</table>
+<button (click)="addUser()">Add User</button>

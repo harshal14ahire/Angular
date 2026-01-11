@@ -1,0 +1,19 @@
+@if (loading) {
+  <div class="loading">
+    loading...
+  </div>
+} @else if (users.length === 0) {
+  <div class="no-users">
+    No users founds
+  </div>
+} @else if (error) {
+  <div class="error">
+    An error occurred
+  </div>
+} @else {
+  <ul>
+    @for (user of users; track user.id) {
+      <li>{{ user.name }}</li>
+    }
+  </ul>
+}

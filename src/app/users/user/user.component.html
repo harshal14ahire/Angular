@@ -1,0 +1,8 @@
+<div>
+  <a [routerLink]="['/users/',user().id,'tasks']" routerLinkActive="selected">
+    <img [src]="imagePath()" alt="users image"/>
+    <span>{{ user().name }}</span>
+  </a>
+</div>
+
+
